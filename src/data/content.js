@@ -27,7 +27,7 @@ export const scenes = {
     body: [
       'วันหนึ่งที่กลายเป็นจุดเริ่มต้นของคำว่าเรา',
       'ไม่รู้เลยว่าเรื่องราวหลังจากวันนั้นจะพาเราไปเจออะไรบ้าง',
-      'แต่ดีใจนะ ที่วันนั้นมีเราเกิดขึ้น'
+      'แต่เค้าดีใจนะ ที่วันนั้นมีคำว่าเราเกิดขึ้น'
     ]
   },
   moments: {
@@ -47,7 +47,7 @@ export const scenes = {
     body: [
       'ระหว่างทางอาจมีทั้งวันที่สดใสและวันที่ไม่ง่าย',
       'แต่ทุกช่วงเวลาล้วนเป็นส่วนหนึ่งของเรื่องราวนี้',
-      'ขอบคุณที่เป็นส่วนหนึ่งของการเดินทางนะ'
+      'ขอบคุณที่มาเป็นส่วนหนึ่งของการเดินทางนะคะ'
     ]
   },
   letter: {
@@ -60,15 +60,15 @@ export const scenes = {
     lines: [
       'ถึงชมพู่,',
       '',
-      'ขอบคุณที่เข้ามาเป็นส่วนหนึ่งในชีวิตนะ',
-      'ขอบคุณสำหรับช่วงเวลาดี ๆ ความทรงจำ และเรื่องเล็ก ๆ ที่เราได้แบ่งปันกัน',
+      'ขอบคุณที่เข้ามาเป็นส่วนหนึ่งในชีวิตเค้านะ',
+      'ขอบคุณสำหรับช่วงเวลาดี ๆ ความทรงจำ และเรื่องราวเล็ก ๆ ที่เราได้แบ่งปันกัน',
       '',
-      'ผมอาจไม่ได้พูดทุกอย่างออกไปได้เก่งเสมอ',
-      'แต่ผมอยากให้รู้ว่าผมเห็นคุณค่าของเรื่องราวที่เรามี',
+      'เค้าอาจไม่ได้พูดทุกอย่างออกไปได้เก่งเสมอ',
+      'แต่เค้าอยากให้รู้ว่าเค้าเห็นคุณค่าของทุกเรื่องราวที่เรามี',
       'และทุกช่วงเวลาที่ได้ใช้ร่วมกัน',
       '',
-      'ไม่ว่าข้างหน้าจะมีบทไหนรออยู่',
-      'ผมก็หวังว่าเราจะยังได้สร้างความทรงจำดี ๆ เพิ่มขึ้นอีก',
+      'ไม่ว่าข้างหน้าจะมีบทไหนหรืออะไรรออยู่',
+      'เค้าก็หวังว่าเราจะยังได้สร้างความทรงจำดี ๆ เพิ่มขึ้นไปอีก',
       '',
       'ด้วยความรู้สึกดี ๆ เสมอ'
     ]
@@ -78,7 +78,7 @@ export const scenes = {
     title: 'The best parts are still unwritten.',
     subtitle: 'A future with room for more memories.',
     body: [
-      'เราอาจยังไม่รู้ว่าหน้าถัดไปจะเป็นอย่างไร',
+      'เราอาจยังไม่รู้ว่าหนังสือหน้าถัดไปจะเป็นอย่างไร',
       'แต่ยังมีสถานที่ให้ไป เพลงให้ฟัง เรื่องให้หัวเราะ',
       'และความทรงจำอีกมากมายที่รอให้เราได้พบ'
     ]
@@ -88,7 +88,7 @@ export const scenes = {
     title: 'To be continued.',
     subtitle: 'Happy anniversary, Chompoo.',
     body: [
-      'สุขสันต์วันครบรอบนะครับ',
+      'สุขสันต์วันครบรอบนะคะ',
       'ขอบคุณสำหรับเรื่องราวตั้งแต่ 17 May 2023 จนถึงวันนี้'
     ],
     english: ['Our story isn’t finished yet.', 'There’s still so much more to come.'],
@@ -102,19 +102,19 @@ export const scenes = {
 // `image` = base name of a file in src/assets/images (see images.js).
 // Placeholder captions are clearly marked. Replace with your real ones.
 export const gallery = [
-  { image: 'gallery-1', caption: '[Placeholder caption — replace with a real memory]' },
-  { image: 'gallery-2', caption: '[Placeholder caption — replace with a real memory]' },
-  { image: 'gallery-3', caption: '[Placeholder caption — replace with a real memory]' },
-  { image: 'gallery-4', caption: '[Placeholder caption — replace with a real memory]' },
-  { image: 'gallery-5', caption: '[Placeholder caption — replace with a real memory]' },
-  { image: 'gallery-6', caption: '[Placeholder caption — replace with a real memory]' }
+  { image: 'gallery-1', caption: '' },
+  { image: 'gallery-2', caption: '' },
+  { image: 'gallery-3', caption: '' },
+  { image: 'gallery-4', caption: '' },
+  { image: 'gallery-5', caption: '' },
+  { image: 'gallery-6', caption: '' }
 ];
 
 // ─── Timeline (Scene 04) — all editable ────────────────────────────
 // No real events are invented. Every item below is a marked placeholder.
 export const timeline = [
   { date: '17 May 2023', title: 'Where it began', text: 'The day our paths crossed.', image: 'timeline-1' },
-  { date: '[PLACEHOLDER DATE]', title: '[Placeholder moment]', text: 'Replace with a real memory from your story.', image: 'timeline-2' },
-  { date: '[PLACEHOLDER DATE]', title: '[Placeholder moment]', text: 'Replace with a real memory from your story.', image: 'timeline-3' },
-  { date: '[PLACEHOLDER DATE]', title: '[Placeholder moment]', text: 'Replace with a real memory from your story.', image: 'timeline-4' }
+  { date: 'The Day of หมูกระทะ', title: 'Where it belong', text: 'เธอน่ารักเท่าหมูกระทะะ', image: 'timeline-2' },
+  { date: 'My Little Princess', title: 'Where it become', text: 'เจ้าชายน้อยกับเธอ น่ารักสุดๆ', image: 'timeline-3' },
+  { date: 'Happy Birthday My Princess', title: 'Where it will be', text: 'วันเกิดเธอปีนี้ เค้าพาเธอไปเป็นเจ้าหญิงได้แล้วนะ', image: 'timeline-4' }
 ];
