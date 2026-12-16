@@ -36,8 +36,8 @@ export const scenes = {
     subtitle: 'Not every beautiful moment needs a camera.',
     body: [
       'บางความทรงจำอาจไม่ได้อยู่ในรูปถ่าย',
-      'แต่อยู่ในบทสนทนา เสียงหัวเราะ และช่วงเวลาธรรมดา ๆ',
-      'ที่พอนึกย้อนกลับไป ก็ยังทำให้ยิ้มได้'
+      'แต่อยู่ในทุกบทสนทนา เสียงหัวเราะ และช่วงเวลาธรรมดา ๆ',
+      'ที่พอนึกย้อนกลับไป ก็ทำให้ขำได้'
     ]
   },
   years: {
@@ -63,14 +63,14 @@ export const scenes = {
       'ขอบคุณที่เข้ามาเป็นส่วนหนึ่งในชีวิตเค้านะ',
       'ขอบคุณสำหรับช่วงเวลาดี ๆ ความทรงจำ และเรื่องราวเล็ก ๆ ที่เราได้แบ่งปันกัน',
       '',
-      'เค้าอาจไม่ได้พูดทุกอย่างออกไปได้เก่งเสมอ',
+      'เค้าอาจไม่ได้พูดทุกอย่างออกไป',
       'แต่เค้าอยากให้รู้ว่าเค้าเห็นคุณค่าของทุกเรื่องราวที่เรามี',
-      'และทุกช่วงเวลาที่ได้ใช้ร่วมกัน',
+      'และทุกช่วงเวลาที่เราได้ใช้ร่วมกัน',
       '',
       'ไม่ว่าข้างหน้าจะมีบทไหนหรืออะไรรออยู่',
       'เค้าก็หวังว่าเราจะยังได้สร้างความทรงจำดี ๆ เพิ่มขึ้นไปอีก',
       '',
-      'ด้วยความรู้สึกดี ๆ เสมอ'
+      'เค้าจะอยู่ข้าง ๆ เธอเสมอ'
     ]
   },
   future: {
@@ -114,7 +114,7 @@ export const gallery = [
 // No real events are invented. Every item below is a marked placeholder.
 export const timeline = [
   { date: '17 May 2023', title: 'Where it began', text: 'The day our paths crossed.', image: 'timeline-1' },
-  { date: 'The Day of หมูกระทะ', title: 'Where it belong', text: 'เธอน่ารักเท่าหมูกระทะะ', image: 'timeline-2' },
-  { date: 'My Little Princess', title: 'Where it become', text: 'เจ้าชายน้อยกับเธอ น่ารักสุดๆ', image: 'timeline-3' },
+  { date: 'The Day of หมูกระทะ', title: 'Where it become', text: 'เธอน่ารักเท่าหมูกระทะะ', image: 'timeline-2' },
+  { date: 'My Little Princess', title: 'Where it belong', text: 'เจ้าชายน้อยกับเธอ น่ารักสุดๆ', image: 'timeline-3' },
   { date: 'Happy Birthday My Princess', title: 'Where it will be', text: 'วันเกิดเธอปีนี้ เค้าพาเธอไปเป็นเจ้าหญิงได้แล้วนะ', image: 'timeline-4' }
 ];
