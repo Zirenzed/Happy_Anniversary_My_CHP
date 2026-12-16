@@ -113,7 +113,7 @@ export const gallery = [
 // ─── Timeline (Scene 04) — all editable ────────────────────────────
 // No real events are invented. Every item below is a marked placeholder.
 export const timeline = [
-  { date: '17 May 2023', title: 'Where it began', text: 'The day our paths crossed.', image: 'timeline-1' },
+  { date: '17 May 2023', title: 'Where it began', text: 'เราเจอกันครั้งแรกที่เยาวราช', image: 'timeline-1' },
   { date: 'The Day of หมูกระทะ', title: 'Where it become', text: 'เธอน่ารักเท่าหมูกระทะะ', image: 'timeline-2' },
   { date: 'My Little Princess', title: 'Where it belong', text: 'เจ้าชายน้อยกับเธอ น่ารักสุดๆ', image: 'timeline-3' },
   { date: 'Happy Birthday My Princess', title: 'Where it will be', text: 'วันเกิดเธอปีนี้ เค้าพาเธอไปเป็นเจ้าหญิงได้แล้วนะ', image: 'timeline-4' }
